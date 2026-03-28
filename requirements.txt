@@ -1,0 +1,14 @@
+numpy>=1.21.0
+opencv-python>=4.5.0
+tensorflow>=2.8.0
+keras>=2.8.0
+Pillow>=8.3.0
+pyttsx3>=2.90
+SpeechRecognition>=3.8.1
+cvzone>=1.5.6
+wikipedia>=1.4.0
+requests>=2.25.1
+textblob>=0.17.1
+pyjokes>=0.6.0
+pyautogui>=0.9.53
+pywhatkit>=5.4
