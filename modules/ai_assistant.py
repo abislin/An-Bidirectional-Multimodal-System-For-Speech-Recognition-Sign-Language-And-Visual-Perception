@@ -32,7 +32,7 @@ class AIAssistant:
         self.tts_engine.setProperty('volume', 1.0)
 
         # Weather API
-        self.weather_api_key = "dee8a78285d9eb88871d090653098838"
+        self.weather_api_key = "enter your api key"
 
         # Application paths
         self.app_paths = {

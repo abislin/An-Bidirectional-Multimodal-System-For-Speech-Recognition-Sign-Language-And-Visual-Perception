@@ -26,5 +26,8 @@ A comprehensive application that provides real-time sign language recognition, o
 
 1. Clone the repository:
 ```bash
+
+"add weather api key"
+
 git clone <repository-url>
 cd ASL_Translator_Pro
